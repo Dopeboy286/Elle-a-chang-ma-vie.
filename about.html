@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Biographie — Fanfan Florient</title>
+  <style>
+    /* Reset de base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #0077cc;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      color: #005fa3;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* Header */
+    header {
+      background-color: #fff;
+      padding: 15px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      height: 100px; /* logo plus grand */
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .logo:hover {
+      transform: scale(1.05);
+    }
+
+    nav a {
+      margin-left: 20px;
+      font-weight: 500;
+    }
+
+    nav a.active {
+      font-weight: bold;
+      border-bottom: 2px solid #0077cc;
+      padding-bottom: 3px;
+    }
+
+    main h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.2rem;
+      color: #222;
+    }
+
+    /* Biographie */
+    .bio-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .bio-photo {
+      flex: 1 1 250px;
+      text-align: center;
+    }
+
+    .bio-photo img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #0077cc;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .bio-photo img:hover {
+      transform: scale(1.05);
+    }
+
+    .bio-text {
+      flex: 2 1 400px;
+    }
+
+    .bio-text h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #0077cc;
+    }
+
+    .bio-text p {
+      margin-bottom: 15px;
+      font-size: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+      background-color: #fff;
+      box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+      }
+
+      .logo {
+        height: 120px;
+      }
+
+      .bio-grid {
+        flex-direction: column;
+      }
+
+      .bio-photo img {
+        width: 200px;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="https://i.postimg.cc/T2bK8DJ6/15b33455fb50f9cf9b9ea65e8936e046.jpg" 
+             alt="Logo du livre" 
+             class="logo"/>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="about.html" class="nav-link active">Biographie</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container content">
+    <article class="bio">
+      <h1>Biographie</h1>
+      <section class="bio-grid">
+        <!-- Photo -->
+        <div class="bio-photo">
+          <img src="https://i.postimg.cc/HxwjMGxH/IMG-20251018-WA0127.jpg" alt="Photo de Fanfan Florient" />
+        </div>
+        <!-- Texte -->
+        <div class="bio-text">
+          <h2>Fanfan Florient</h2>
+          <p>Né le <strong>30 décembre 2007</strong> aux <strong>Cayes</strong>, zone de <strong>Dexia</strong> (Haïti), Fanfan Florient est un jeune auteur passionné de <strong>musique</strong>, de <strong>programmation</strong> et de <strong>développement</strong>.</p>
+          <p>À 17 ans — bientôt 18 — il se distingue par son tempérament calme, ouvert et réfléchi. Ayant grandi sans la présence paternelle, il a transformé cette absence en force et en compréhension envers les autres.</p>
+          <p>À travers son livre <em>« Comment elle a changé ma vie »</em>, il partage une histoire de loyauté, de douleur et de transformation personnelle.</p>
+          <p>💬 <a href="https://ngl.link/antistress31143" target="_blank">Donne ton avis</a></p>
+          <p>📱 <a href="https://wa.me/50946183134" target="_blank">Contacte Fanfan sur WhatsApp</a></p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      © <span id="year-2"></span> Fanfan Florient — Tous droits réservés
+    </div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    document.getElementById('year-2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
